@@ -22,6 +22,12 @@ local library with no server at all. Themeable down to the token layer, with a s
 Offline-first video analysis in the browser. Local files or YouTube, timestamped markdown notes,
 export and import of whole sessions. No backend, no account, nothing leaves your machine.
 
+### [upex](https://github.com/JennyTheGem/upex)
+
+A Node CLI that gets you to your projects fast. Name a folder, app or URL once, then open it in
+Explorer, VS Code, a terminal or Claude Code with one word. Tags, workspaces, script runner,
+shell completion, and a small browser UI to manage it all.
+
 ### Specula (planned)
 
 Self-hosted Minecraft server management with a Discord bot attached: multi-server dashboard,
