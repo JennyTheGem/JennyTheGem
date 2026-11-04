@@ -22,6 +22,13 @@ local library with no server at all. Themeable down to the token layer, with a s
 Offline-first video analysis in the browser. Local files or YouTube, timestamped markdown notes,
 export and import of whole sessions. No backend, no account, nothing leaves your machine.
 
+### [md-editor](https://github.com/JennyTheGem/md-editor)
+
+The markdown editor behind EzReplay's notes, as a React package on CodeMirror 6. Live preview that
+hides syntax off the cursor line, tables you edit in place, callouts, code blocks with copy buttons,
+`/` and `:` menus, find and replace, and opt-in timestamp pills for video notes. Built on one lezer
+syntax tree, no regexes, themed through CSS variables.
+
 ### [upex](https://github.com/JennyTheGem/upex)
 
 A Node CLI that gets you to your projects fast. Name a folder, app or URL once, then open it in
