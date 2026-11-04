@@ -35,6 +35,12 @@ A Node CLI that gets you to your projects fast. Name a folder, app or URL once, 
 Explorer, VS Code, a terminal or Claude Code with one word. Tags, workspaces, script runner,
 shell completion, and a small browser UI to manage it all.
 
+### [upgo](https://github.com/JennyTheGem/upgo)
+
+Structured goals for every project, built for working with AI agents. Each repo keeps a `goals.json`
+that agents only touch through a validating CLI, plus a slim generated `goals.md` for their context.
+A local dashboard over every project with filters, drag to reorder, live updates and agent suggestions.
+
 ### Specula (planned)
 
 Self-hosted Minecraft server management with a Discord bot attached: multi-server dashboard,
