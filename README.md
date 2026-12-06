@@ -1,14 +1,44 @@
-# Heyo, im Jenny
+# Heyo, I'm Jenny
 
-Frontend and UI developer. I build cross-platform apps and the design systems behind them,
-and I care about how they feel: motion, typography, and interfaces that stay polished on every screen.
+Frontend and UI developer. I build cross-platform apps and the design systems behind them.
+Most of my time goes into motion and typography.
 
 Solo dev behind **[uplift-beyond.de](https://uplift-beyond.de)**, where my apps live.
 My work is at **[jenny.uplift-beyond.de](https://jenny.uplift-beyond.de)**.
 
----
-
 ## Projects
+
+### [EzReplay Pro](https://ezreplay.uplift-beyond.de)
+
+Offline-first video analysis in the browser. Local files or YouTube, timestamped markdown notes,
+export and import of whole sessions. Everything stays on your machine.
+
+### [md-editor](https://github.com/JennyTheGem/md-editor)
+
+The markdown editor behind EzReplay's notes, as a React package on CodeMirror 6. Syntax hides
+once the cursor leaves a line, and tables are edited in place. Built on one lezer syntax tree.
+
+```sh
+npm install @uplift-beyond/md-editor
+```
+
+### [upex](https://github.com/JennyTheGem/upex)
+
+A Node CLI that gets you to your projects fast. Name a folder, app or URL once, then open it in
+Explorer, VS Code, a terminal or Claude Code with one word.
+
+```sh
+npm i -g @uplift-beyond/upex
+```
+
+### [upgo](https://github.com/JennyTheGem/upgo)
+
+Structured goals for every project, built for working with AI agents. Each repo keeps a `goals.json`
+that agents only touch through a validating CLI, plus a slim generated `goals.md` for their context.
+
+```sh
+npm i -g @uplift-beyond/upgo
+```
 
 ### Velora (in development)
 
@@ -23,60 +53,18 @@ Accessible, animated React components you copy into your app with `npx beyondui 
 then own. Every component passes a quality gate for axe, contrast and lint rules, and has its own
 docs page with a live preview. MIT licensed.
 
-### [EzReplay Pro](https://ezreplay.uplift-beyond.de)
-
-Offline-first video analysis in the browser. Local files or YouTube, timestamped markdown notes,
-export and import of whole sessions. No backend, no account, nothing leaves your machine.
-
-### [md-editor](https://github.com/JennyTheGem/md-editor)
-
-The markdown editor behind EzReplay's notes, as a React package on CodeMirror 6. Live preview that
-hides syntax off the cursor line, tables you edit in place, callouts, code blocks with copy buttons,
-`/` and `:` menus, find and replace, and opt-in timestamp pills for video notes. Built on one lezer
-syntax tree, no regexes, themed through CSS variables.
-
-```sh
-npm install @uplift-beyond/md-editor
-```
-
-### [upex](https://github.com/JennyTheGem/upex)
-
-A Node CLI that gets you to your projects fast. Name a folder, app or URL once, then open it in
-Explorer, VS Code, a terminal or Claude Code with one word. Tags, workspaces, script runner,
-shell completion, and a small browser UI to manage it all.
-
-```sh
-npm i -g @uplift-beyond/upex
-```
-
-### [upgo](https://github.com/JennyTheGem/upgo)
-
-Structured goals for every project, built for working with AI agents. Each repo keeps a `goals.json`
-that agents only touch through a validating CLI, plus a slim generated `goals.md` for their context.
-A local dashboard over every project with filters, drag to reorder, live updates and agent suggestions.
-
-```sh
-npm i -g @uplift-beyond/upgo
-```
-
 ### Specula (planned)
 
 Self-hosted Minecraft server management with a Discord bot attached: multi-server dashboard,
 live console, whitelist flow, backups. React + Fastify + SQLite, brought up by a single
 docker-compose on a fresh VPS.
 
----
-
 ## Fun facts
 
 - Two rabbits supervise most of my commits
-- I would rather spend an afternoon on one animation than ship five flat screens
-
----
+- I can spend a whole afternoon on one animation
 
 ## Connect
 
-- Portfolio: [jenny.uplift-beyond.de](https://jenny.uplift-beyond.de)
-- Website: [uplift-beyond.de](https://uplift-beyond.de)
 - Discord: `JennyTheGem`
 - Support my work: [ko-fi.com/jennythegem](https://ko-fi.com/jennythegem)
