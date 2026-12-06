@@ -67,17 +67,6 @@ docker-compose on a fresh VPS.
 
 ---
 
-## What I work with
-
-- **Languages:** TypeScript, JavaScript
-- **Frontend:** React, Zustand, Vite, token-based design systems, i18n
-- **Cross-platform:** Electron, Capacitor, Docker
-- **Backend:** Node, Fastify, SQLite
-- **Motion:** GSAP, Motion, CSS animation with a performance budget
-- **Creative:** Photoshop, Lightroom, HitFilm
-
----
-
 ## Fun facts
 
 - Two rabbits supervise most of my commits
