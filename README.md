@@ -17,6 +17,12 @@ Android build from one React + TypeScript codebase. Talks to my own self-hosted 
 to the Subsonic family (Navidrome, Airsonic, gonic, Ampache), to Jellyfin/Emby, or to a purely
 local library with no server at all. Themeable down to the token layer, with a sandboxed plugin SDK.
 
+### BeyondUI (in development)
+
+Accessible, animated React components you copy into your app with `npx beyondui add <name>` and
+then own. Every component passes a quality gate for axe, contrast and lint rules, and has its own
+docs page with a live preview. MIT licensed.
+
 ### [EzReplay Pro](https://ezreplay.uplift-beyond.de)
 
 Offline-first video analysis in the browser. Local files or YouTube, timestamped markdown notes,
@@ -29,17 +35,29 @@ hides syntax off the cursor line, tables you edit in place, callouts, code block
 `/` and `:` menus, find and replace, and opt-in timestamp pills for video notes. Built on one lezer
 syntax tree, no regexes, themed through CSS variables.
 
+```sh
+npm install @uplift-beyond/md-editor
+```
+
 ### [upex](https://github.com/JennyTheGem/upex)
 
 A Node CLI that gets you to your projects fast. Name a folder, app or URL once, then open it in
 Explorer, VS Code, a terminal or Claude Code with one word. Tags, workspaces, script runner,
 shell completion, and a small browser UI to manage it all.
 
+```sh
+npm i -g @uplift-beyond/upex
+```
+
 ### [upgo](https://github.com/JennyTheGem/upgo)
 
 Structured goals for every project, built for working with AI agents. Each repo keeps a `goals.json`
 that agents only touch through a validating CLI, plus a slim generated `goals.md` for their context.
 A local dashboard over every project with filters, drag to reorder, live updates and agent suggestions.
+
+```sh
+npm i -g @uplift-beyond/upgo
+```
 
 ### Specula (planned)
 
@@ -72,3 +90,4 @@ docker-compose on a fresh VPS.
 - Portfolio: [jenny.uplift-beyond.de](https://jenny.uplift-beyond.de)
 - Website: [uplift-beyond.de](https://uplift-beyond.de)
 - Discord: `JennyTheGem`
+- Support my work: [ko-fi.com/jennythegem](https://ko-fi.com/jennythegem)
