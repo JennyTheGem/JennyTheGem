@@ -42,10 +42,7 @@ npm i -g @uplift-beyond/upgo
 
 ### Velora (in development)
 
-A music client for your own library, running as a web app, an Electron desktop app and an
-Android build from one React + TypeScript codebase. Talks to my own self-hosted Node backend,
-to the Subsonic family (Navidrome, Airsonic, gonic, Ampache), to Jellyfin/Emby, or to a purely
-local library with no server at all. Themeable down to the token layer, with a sandboxed plugin SDK.
+A music client for your own library. Talks to the Subsonic family (Navidrome, Airsonic, gonic, Ampache), to Jellyfin/Emby, or to a purely local library with no server at all. Themeable down to the token layer, with a sandboxed plugin SDK.
 
 ### BeyondUI (in development)
 
