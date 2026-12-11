@@ -41,7 +41,7 @@ keeps a `goals.json` that agents only touch through a validating CLI, plus a sli
 npm i -g @uplift-beyond/upgo
 ```
 
-### [nest](https://github.com/JennyTheGem/nest) (in development)
+### nest (in development)
 
 One home for your coding agents, whichever tool runs them. More soon.
 
