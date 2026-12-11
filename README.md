@@ -16,7 +16,7 @@ export and import of whole sessions. Everything stays on your machine.
 ### [md-editor](https://github.com/JennyTheGem/md-editor)
 
 The markdown editor behind EzReplay's notes, as a React package on CodeMirror 6. Syntax hides
-once the cursor leaves a line, and tables are edited in place. Built on one lezer syntax tree.
+once the cursor leaves a line, and tables are edited in place.
 
 ```sh
 npm install @uplift-beyond/md-editor
@@ -33,12 +33,17 @@ npm i -g @uplift-beyond/upex
 
 ### [upgo](https://github.com/JennyTheGem/upgo)
 
-Structured goals for every project, built for working with AI agents. Each repo keeps a `goals.json`
-that agents only touch through a validating CLI, plus a slim generated `goals.md` for their context.
+A goals list for every project that AI agents can read and update without breaking it. Each repo
+keeps a `goals.json` that agents only touch through a validating CLI, plus a slim generated
+`goals.md` for their context.
 
 ```sh
 npm i -g @uplift-beyond/upgo
 ```
+
+### [nest](https://github.com/JennyTheGem/nest) (in development)
+
+One home for your coding agents, whichever tool runs them. More soon.
 
 ### Velora (in development)
 
